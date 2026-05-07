@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+a {
+  color: #0f83fd;
+  text-decoration: none;
+}
+
+.container {
+  padding: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #081d35;
+  }
+  a {
+    color: #3ea8ff;
+  }
+}
