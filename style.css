@@ -12,11 +12,10 @@ ul {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 24px;
 }
 
 a {
-  color: #0f83fd;
   text-decoration: none;
 }
 
@@ -24,11 +23,19 @@ a {
   padding: 32px;
 }
 
+.link-button{
+  padding: 8px 16px;
+  background-color: #deedfc;
+  border-radius: 8px;
+  color: #0f83fd;
+}
+
 @media (prefers-color-scheme: dark) {
   body {
     background-color: #081d35;
   }
-  a {
+  .link-button {
+    background-color: #1c3355;
     color: #3ea8ff;
   }
 }
