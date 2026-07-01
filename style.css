@@ -21,6 +21,9 @@ a {
 
 .container {
   padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
 }
 
 .link-button{
